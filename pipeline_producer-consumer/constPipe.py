@@ -1,4 +1,5 @@
-SRC1  = "98.90.53.6"
-SRC2  = "98.94.46.36"
-PORT1 = "5678"
-PORT2 = "5679"
+import os
+SRC1  = os.environ.get('STAGE1_HOST', 'localhost')
+SRC2  = os.environ.get('STAGE2_HOST', 'localhost')
+PORT1 = os.environ.get('PORT1', '5678')
+PORT2 = os.environ.get('PORT2', '5679')
